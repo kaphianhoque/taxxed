@@ -1,0 +1,3 @@
+export default function Placeholder({ title }: { title: string }) {
+  return <div className="page"><header className="topbar"><div><p className="eyebrow">TAXXED WORKSPACE</p><h1>{title}</h1><p className="muted">This module is scaffolded and ready for the next development phase.</p></div></header><section className="panel placeholder-panel"><div className="empty-icon">✦</div><h2>{title} is coming next</h2><p>We'll implement this module after the database and authentication foundations are ready.</p></section></div>;
+}
